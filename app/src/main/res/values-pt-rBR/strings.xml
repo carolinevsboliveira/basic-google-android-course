@@ -2,4 +2,7 @@
 <resources>
     <string name="i_love_you">Eu te amo</string>
     <string name="from">De: %1$s</string>
+    <string name="jetpack_compose_tutorial">Tutorial de Jetpack Compose</string>
+    <string name="jetpack_compose_text_p1">O Jetpack Compose é um kit de ferramentas moderno para a criação de interfaces de usuário nativas para Android. O Compose simplifica e acelera o desenvolvimento de interfaces de usuário no Android com menos código, ferramentas poderosas e APIs Kotlin intuitivas.</string>
+    <string name="jetpack_compose_text_p2">Neste tutorial, você criará um componente de interface de usuário simples com funções declarativas. Você chama funções do Compose para dizer quais elementos deseja e o compilador do Compose faz o resto. O Compose é construído em torno de funções Composable. Essas funções permitem definir a interface de usuário do seu aplicativo programaticamente, pois permitem descrever sua aparência e fornecer dependências de dados, em vez de se concentrar no processo de construção da interface, como inicializar um elemento e anexá-lo a um elemento pai. Para criar uma função Composable, adicione a anotação @Composable ao nome da função.</string>
 </resources>

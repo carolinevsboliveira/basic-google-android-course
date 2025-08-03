@@ -35,7 +35,7 @@ class MainActivity : ComponentActivity() {
         setContent {
             Google_first_sampleTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                   HappyBirthdayImage(message = "Carol", from = "Carol", modifier = Modifier.padding(innerPadding))
+                   JetpackComposeTutorial(modifier = Modifier.padding(innerPadding))
                 }
             }
         }
@@ -43,52 +43,41 @@ class MainActivity : ComponentActivity() {
 }
 
 @Composable
-fun HappyBirthdayImage(message: String, from: String, modifier: Modifier = Modifier){
-    val image = painterResource(R.drawable.androidparty)
-    Box(modifier){
-        Image(painter = image, contentDescription = null, contentScale = ContentScale.Crop, alpha = 0.5F)
-       GreetingText(message = "Alex", from = "Carol", modifier = Modifier.fillMaxSize())
+fun JetpackComposeTutorial(modifier: Modifier = Modifier){
+    val image = painterResource(R.drawable.jetpack_compose_tutorial_image)
+    Column (modifier = modifier){
+        Image(painter = image, contentDescription = null)
+        JetpackComposeTutorialText()
     }
 }
 
 @Composable
-fun GreetingText(message: String, from: String, modifier: Modifier = Modifier) {
-    Column(
-        verticalArrangement = Arrangement.Center,
-        modifier = modifier
-    ) {
+fun JetpackComposeTutorialText(modifier: Modifier = Modifier) {
         Text(
-            text = stringResource(R.string.i_love_you),
-            fontSize = 50.sp,
-            lineHeight = 52.sp,
-            textAlign = TextAlign.Center,
-            modifier = Modifier
-                .padding(8.dp)
-                .fillMaxWidth()
+            text = stringResource(R.string.jetpack_compose_tutorial),
+            fontSize = 24.sp,
+            modifier = Modifier.padding(16.dp)
         )
         Text(
-            text = message,
-            fontSize = 75.sp,
-            lineHeight = 90.sp,
-            textAlign = TextAlign.Center,
-            modifier = Modifier
-                .padding(16.dp)
-                .fillMaxWidth()
+            text = stringResource(R.string.jetpack_compose_text_p1),
+            fontSize = 16.sp,
+            textAlign = TextAlign.Justify,
+            modifier = Modifier.padding(16.dp).background(color = Color.Cyan)
+
         )
         Text(
-            text = stringResource(R.string.from, from),
-            fontSize = 36.sp,
-            modifier = Modifier
-                .padding(8.dp)
-                .align(alignment = Alignment.End)
+            text = stringResource(R.string.jetpack_compose_text_p2),
+            fontSize = 16.sp,
+            textAlign = TextAlign.Justify,
+            modifier = Modifier.padding(16.dp)
         )
-    }
+
 }
 
 @Preview(showBackground = true)
 @Composable
 fun GreetingPreview() {
     Google_first_sampleTheme {
-        HappyBirthdayImage(message = "Carol", from = "Carol", modifier = Modifier)
+        JetpackComposeTutorial(modifier = Modifier)
     }
 }
