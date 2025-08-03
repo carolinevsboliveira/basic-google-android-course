@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name" translatable="false">google_first_sample</string>
+    <string name="i_love_you">I love you</string>
+    <string name="from">from: %1$s</string>
+</resources>
